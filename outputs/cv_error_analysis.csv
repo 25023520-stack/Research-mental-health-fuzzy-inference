@@ -1,0 +1,4 @@
+Model (OOF 5-fold),Số dòng đổi nhãn vs Tree3,Lỗi lệch 1 bậc,Lỗi lệch 2 bậc (0<->2),OOF_Acc,OOF_MacroF1
+Tree3 / Centroid (k=0.0),0,1672,203,0.6166,0.6177
+Centroid (k=0.1),34,1706,183,0.6137,0.6158
+Centroid (k=1.0),187,1777,148,0.6063,0.6112

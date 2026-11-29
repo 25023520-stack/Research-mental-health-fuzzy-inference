@@ -1,0 +1,7 @@
+R1: schizophrenia <= 0.2545 VÀ anxiety <= 3.0613 VÀ schizophrenia <= 0.2071  =>  trầm cảm Cao
+R2: schizophrenia <= 0.2545 VÀ anxiety <= 3.0613 VÀ schizophrenia > 0.2071  =>  trầm cảm Vừa
+R3: schizophrenia <= 0.2545 VÀ anxiety > 3.0613  =>  trầm cảm Cao
+R4: schizophrenia > 0.2545 VÀ bipolar <= 0.3372 VÀ eating <= 0.1756  =>  trầm cảm Thấp
+R5: schizophrenia > 0.2545 VÀ bipolar <= 0.3372 VÀ eating > 0.1756  =>  trầm cảm Vừa
+R6: schizophrenia > 0.2545 VÀ bipolar > 0.3372 VÀ anxiety <= 3.7334  =>  trầm cảm Thấp
+R7: schizophrenia > 0.2545 VÀ bipolar > 0.3372 VÀ anxiety > 3.7334  =>  trầm cảm Vừa

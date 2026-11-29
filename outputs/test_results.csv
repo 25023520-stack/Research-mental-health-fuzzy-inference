@@ -1,0 +1,5 @@
+Model,Test_Acc,Test_MacroF1,Lỗi_lệch_2_bậc
+Majority,0.3374,0.1682,394
+LogReg,0.6033,0.6037,68
+Tree (depth=3) / k=0.0,0.6203,0.6207,34
+Fuzzy Centroid (k=0.1),0.6203,0.6207,34
