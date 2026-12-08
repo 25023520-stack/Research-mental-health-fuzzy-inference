@@ -1,6 +1,6 @@
 # Nhật ký sử dụng AI (SP3) – Nhóm 6 – BẢN TỔNG HỢP
 
-**Người ghi:** Trần Anh Quân - 25023520 · **Lớp:** UET.CS2046 · **Công cụ chính:** Claude (claude.ai/app, Project btlAI), sử dụng thêm Gemini để đối chứng.
+**Người ghi:** Trần Anh Quân - 25023520 · **Lớp:** UET.CS2046 6 · **Giảng viên:** Nguyễn Lưu Tú · **Công cụ chính:** Claude (claude.ai/app, Project btlAI), sử dụng thêm Gemini để đối chứng.
 
 ## Bảng tổng hợp
 
