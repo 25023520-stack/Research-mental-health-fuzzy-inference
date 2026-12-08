@@ -48,7 +48,7 @@
   ```text
   data/1- mental-illnesses-prevalence.csv
   ```
-* **Quản lý dữ liệu:** Repository không chứa file dữ liệu gốc (thư mục `data/` đã được cấu hình trong `.gitignore`).
+* **Quản lý dữ liệu:** Repository không chứa file dữ liệu gốc (thư mục `data/` đã được cấu hình trong `.gitignore`), nhưng nếu nộp dưới dạng file zip thì dữ liệu đã có sẵn trong data/.
 * **Bản chất dữ liệu:** Dữ liệu là số liệu ước lượng từ mô hình GBD (Global Burden of Disease) được tổng hợp qua *Our World in Data*, không phải số liệu thu thập từ khảo sát trực tiếp.
 
 ---
