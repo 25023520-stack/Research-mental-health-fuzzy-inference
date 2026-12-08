@@ -63,7 +63,7 @@
 
 | Trường | Nội dung |
 |---|---|
-| Thời gian | 3/11/2026⟧ |
+| Thời gian | 3/11/2026 |
 | Công cụ AI | Claude (Project btlAI) |
 | Mục đích | Nhóm thấy hướng ban đầu tìm hiểu liên quan nhiều đến học máy nặng, muốn hướng nhẹ bám nội dung được học; biết giáo trình thật có gì |
 | Prompt | Lượt 1: "bọn t có thể có hướng đi nào khác với cái dataset đó nhẹ nhàng hơn, phù hợp hơn với những gì bọn t được học k". Lượt 2: "m có thể đọc được giáo trình trong link k, có thì đọc đi, còn k thì chỉ t cách để t cho m đọc" |
